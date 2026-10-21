@@ -139,6 +139,24 @@
     .footer-brand { position: relative; z-index: 101; }
   }
 </style>
+<style data-pc-nav>
+  /* nav: never wrap; tighter on small laptops; phone-style menu on tablets */
+  .nav-links a { white-space: nowrap; }
+  @media (min-width: 1101px) and (max-width: 1300px) {
+    nav { padding: 0 24px; }
+    .nav-links { gap: 2px; }
+    .nav-links a { padding: 8px 10px; font-size: 12px; letter-spacing: 0.3px; }
+    .nav-cta { padding: 10px 16px !important; }
+  }
+  @media (min-width: 769px) and (max-width: 1100px) {
+  .hamburger { display: block; }
+  nav { padding: 0 20px; position: sticky; top: 0; z-index: 1000; grid-template-columns: auto auto; justify-content: space-between; }
+  .nav-links { display: none; position: absolute; top: 85px; left: 0; right: 0; background: var(--white); flex-direction: column; align-items: stretch; padding: 10px 0; box-shadow: 0 8px 20px rgba(0,0,0,0.12); z-index: 1050; list-style: none; }
+  .nav-links.open { display: flex; }
+  .nav-links li a { padding: 14px 24px; border-bottom: 1px solid #f0f0f0; font-size: 14px; display: block; }
+  .nav-links li:last-child a { border-bottom: none; margin: 10px 16px; text-align: center; }
+  }
+</style>
 </head>
 <body>
 <div class="top-bar">📞 <a href="tel:8315663248">(831) 566-3248</a> &nbsp;|&nbsp; 📧 <a href="mailto:richrod@peninsula.construction">richrod@peninsula.construction</a> &nbsp;|&nbsp;
