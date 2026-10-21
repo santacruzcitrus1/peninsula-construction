@@ -41,5 +41,5 @@
 - [California Coastal Commission permitting on the Central Coast](https://peninsula.construction/blog-posts/california-coastal-commission-permitting-central-coast.html)
 
 ## Cities served
-Santa Cruz, Capitola, Watsonville, Monterey, Pacific Grove, Seaside, Marina, Salinas, Hollister, Gilroy, Morgan Hill, San Jose.
+Santa Cruz, Scotts Valley, Capitola, Aptos, Soquel, Watsonville, unincorporated Santa Cruz County, Monterey, Pacific Grove, Carmel, Seaside, Marina, Salinas, Hollister, Gilroy, Morgan Hill, San Jose.
 City pages follow the pattern https://peninsula.construction/city-pages/<city>.html (for example https://peninsula.construction/city-pages/salinas.html).
