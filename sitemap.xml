@@ -133,6 +133,21 @@
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://peninsula.construction/blog-posts/pacific-grove-adu-guide-2026.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://peninsula.construction/blog-posts/hollister-adu-guide-2026.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://peninsula.construction/blog-posts/how-long-does-it-take-to-build-an-adu-central-coast.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
 
   <!-- City Pages -->
   <url>
